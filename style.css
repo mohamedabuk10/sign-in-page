@@ -46,7 +46,7 @@ body{
 }
 
 .container button{
-    background-color: rgb(255, 13, 13);
+    background-color: rgb(80, 135, 42);
     color: #fff;
     font-size: 12px;
     padding: 10px 45px;
@@ -159,7 +159,7 @@ body{
     border-radius: 20px;
 }
 
-.toggle{    background-color: rgba(255, 4, 4, 0.952);
+.toggle{    background-color: rgb(80, 135, 42);
     height: 100%;
     color: #fff;
     position: relative;
